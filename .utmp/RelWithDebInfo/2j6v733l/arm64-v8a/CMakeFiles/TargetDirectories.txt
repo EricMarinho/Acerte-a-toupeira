@@ -1,0 +1,5 @@
+C:/GameDev/Unity/Acerte a toupeira/.utmp/RelWithDebInfo/2j6v733l/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/GameDev/Unity/Acerte a toupeira/.utmp/RelWithDebInfo/2j6v733l/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/GameDev/Unity/Acerte a toupeira/.utmp/RelWithDebInfo/2j6v733l/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/GameDev/Unity/Acerte a toupeira/.utmp/RelWithDebInfo/2j6v733l/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/GameDev/Unity/Acerte a toupeira/.utmp/RelWithDebInfo/2j6v733l/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
